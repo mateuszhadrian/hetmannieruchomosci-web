@@ -782,6 +782,158 @@
     "r2Key": "offers/12860117/118694600-b08e2f19.jpg",
     "goneSince": "2026-11-20"
   },
+  "https://static.esticrm.pl/public/images/offers/11355/12873764/119184134_max.jpg": {
+    "etag": "\"6b17d838-38f8c\"",
+    "bytes": 233356,
+    "sha256": "61d71843e6ce27f1ba2b523dc23a3e0d58bac99ada00d19b03a6e83009b09df3",
+    "width": 1200,
+    "height": 901,
+    "r2Key": "offers/12873764/119184134-61d71843.jpg"
+  },
+  "https://static.esticrm.pl/public/images/offers/11355/12873764/119184140_max.jpg": {
+    "etag": "\"6b17d831-36c07\"",
+    "bytes": 224263,
+    "sha256": "c4aafdae667ed38ac525c0ea93c48eca079f936d86ebaf33b6430e4b504d8833",
+    "width": 1200,
+    "height": 900,
+    "r2Key": "offers/12873764/119184140-c4aafdae.jpg"
+  },
+  "https://static.esticrm.pl/public/images/offers/11355/12873764/119184143_max.jpg": {
+    "etag": "\"6b17d82f-43825\"",
+    "bytes": 276517,
+    "sha256": "6e23891735f6447829736939a58ae502eb13fd11014d8dfd9fc7e8a45430d3b6",
+    "width": 1200,
+    "height": 900,
+    "r2Key": "offers/12873764/119184143-6e238917.jpg"
+  },
+  "https://static.esticrm.pl/public/images/offers/11355/12873764/119184152_max.jpg": {
+    "etag": "\"6b17d82f-3e7ca\"",
+    "bytes": 255946,
+    "sha256": "f1da17dc5dac42d6834ba59c2906b73c41797375e56dd49bced9565c9cdf2a71",
+    "width": 1200,
+    "height": 900,
+    "r2Key": "offers/12873764/119184152-f1da17dc.jpg"
+  },
+  "https://static.esticrm.pl/public/images/offers/11355/12873764/119184161_max.jpg": {
+    "etag": "\"6b17d832-47536\"",
+    "bytes": 292150,
+    "sha256": "19756a9a87ca240ada39241859999e5f7640b8128bd6fc09b14f83bbb8157d54",
+    "width": 1200,
+    "height": 900,
+    "r2Key": "offers/12873764/119184161-19756a9a.jpg"
+  },
+  "https://static.esticrm.pl/public/images/offers/11355/12873764/119184182_max.jpg": {
+    "etag": "\"6b17d831-4fcc8\"",
+    "bytes": 326856,
+    "sha256": "de804dda2c75e475a1f60deafafb446e22c8402f43ccfd83e32943ef98850f6f",
+    "width": 1200,
+    "height": 900,
+    "r2Key": "offers/12873764/119184182-de804dda.jpg"
+  },
+  "https://static.esticrm.pl/public/images/offers/11355/12873764/119184188_max.jpg": {
+    "etag": "\"6b17d835-3dad8\"",
+    "bytes": 252632,
+    "sha256": "8fd7c956777994da6c3ea8e225af2b022c9479c889bbf6dec567e961497feb64",
+    "width": 1200,
+    "height": 900,
+    "r2Key": "offers/12873764/119184188-8fd7c956.jpg"
+  },
+  "https://static.esticrm.pl/public/images/offers/11355/12873764/119184206_max.jpg": {
+    "etag": "\"6b17d835-3ac16\"",
+    "bytes": 240662,
+    "sha256": "db52277d3f3afa777cfb90401c1acd7f1a73c50c1667b5da2307687b4f9aeee1",
+    "width": 1200,
+    "height": 900,
+    "r2Key": "offers/12873764/119184206-db52277d.jpg"
+  },
+  "https://static.esticrm.pl/public/images/offers/11355/12873764/119184221_max.jpg": {
+    "etag": "\"6b17d835-3d686\"",
+    "bytes": 251526,
+    "sha256": "f325e7f31706ddde00f471c5f90af3cb870e5de4347fd7f19928466ea4b2b772",
+    "width": 1200,
+    "height": 903,
+    "r2Key": "offers/12873764/119184221-f325e7f3.jpg"
+  },
+  "https://static.esticrm.pl/public/images/offers/11355/12873764/119184230_max.jpg": {
+    "etag": "\"6b17d836-389ef\"",
+    "bytes": 231919,
+    "sha256": "5ea7e1c1baaa03221fb1283ccbde1ac0c17c68e3851a4265aa94995d3f824b18",
+    "width": 1200,
+    "height": 900,
+    "r2Key": "offers/12873764/119184230-5ea7e1c1.jpg"
+  },
+  "https://static.esticrm.pl/public/images/offers/11355/12873764/119184233_max.jpg": {
+    "etag": "\"6b17d834-3b876\"",
+    "bytes": 243830,
+    "sha256": "3a3a0af27177799f4f4079b48409d1aa9d053b5f7efa1b1a262d4f998a9b65ec",
+    "width": 1200,
+    "height": 900,
+    "r2Key": "offers/12873764/119184233-3a3a0af2.jpg"
+  },
+  "https://static.esticrm.pl/public/images/offers/11355/12873764/119184236_max.jpg": {
+    "etag": "\"6b17d833-3f8a3\"",
+    "bytes": 260259,
+    "sha256": "f4b5a3c279575a94c610242a4f2c4b8f7458eb0166e644b14d1384033589de6a",
+    "width": 1200,
+    "height": 892,
+    "r2Key": "offers/12873764/119184236-f4b5a3c2.jpg"
+  },
+  "https://static.esticrm.pl/public/images/offers/11355/12873764/119184242_max.jpg": {
+    "etag": "\"6b17d837-30b62\"",
+    "bytes": 199522,
+    "sha256": "435040c52fe2483d2f29f82645bc7dd13674e77764ed7b53a893056a4ceae000",
+    "width": 1200,
+    "height": 900,
+    "r2Key": "offers/12873764/119184242-435040c5.jpg"
+  },
+  "https://static.esticrm.pl/public/images/offers/11355/12873764/119184257_max.jpg": {
+    "etag": "\"6b17d837-33c76\"",
+    "bytes": 212086,
+    "sha256": "b6d053dda7364caf6692f7e902ee92341bd72a9d7ff53e0a7390cf2e28712299",
+    "width": 1200,
+    "height": 900,
+    "r2Key": "offers/12873764/119184257-b6d053dd.jpg"
+  },
+  "https://static.esticrm.pl/public/images/offers/11355/12873764/119184272_max.jpg": {
+    "etag": "\"6b17d830-463ed\"",
+    "bytes": 287725,
+    "sha256": "752cccb6a667d0758c3c5bd12c17a3c5a0bacffd6531e7842d21f2acb65c98c0",
+    "width": 1200,
+    "height": 901,
+    "r2Key": "offers/12873764/119184272-752cccb6.jpg"
+  },
+  "https://static.esticrm.pl/public/images/offers/11355/12873764/119184290_max.jpg": {
+    "etag": "\"6b17d833-38243\"",
+    "bytes": 229955,
+    "sha256": "b707cff70ac02c789b776128ab44495535ed20a27b400bbb2c52f1832658171b",
+    "width": 1200,
+    "height": 900,
+    "r2Key": "offers/12873764/119184290-b707cff7.jpg"
+  },
+  "https://static.esticrm.pl/public/images/offers/11355/12873764/119425736_max.jpg": {
+    "etag": "\"6b17d839-4f191\"",
+    "bytes": 323985,
+    "sha256": "488aeb7c6c58071226073ab31a375e32ae3d91d0c7963a564d7e5dbb067bb000",
+    "width": 1200,
+    "height": 675,
+    "r2Key": "offers/12873764/119425736-488aeb7c.jpg"
+  },
+  "https://static.esticrm.pl/public/images/offers/11355/12873764/119835650_max.jpg": {
+    "etag": "\"6b17d839-1e410\"",
+    "bytes": 123920,
+    "sha256": "42778a8ba2ddefbff4b4c8a8f264cf96cc21bd59b61374289bee01ea60f15659",
+    "width": 1200,
+    "height": 900,
+    "r2Key": "offers/12873764/119835650-42778a8b.jpg"
+  },
+  "https://static.esticrm.pl/public/images/offers/11355/12873764/119835653_max.jpg": {
+    "etag": "\"6b17d83a-1f20c\"",
+    "bytes": 127500,
+    "sha256": "4af8a1b3a8fdfa4ac23527d40ff9211edbbf1fd452cfc5c201eaafa5780bffac",
+    "width": 1200,
+    "height": 900,
+    "r2Key": "offers/12873764/119835653-4af8a1b3.jpg"
+  },
   "https://static.esticrm.pl/public/images/offers/11355/6272841/45620526_max.jpg": {
     "etag": "\"66d24b53-27a36\"",
     "bytes": 162358,
